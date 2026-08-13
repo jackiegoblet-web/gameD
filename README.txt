@@ -1,0 +1,1 @@
+V31 exact renderer correction only over V30: restores visible cursor puffin, live local and remote tether previews, organic multi-fibre sinewy silk, thick wrapped endpoints, thin taut centres, bidirectional travelling twinkles, strain colours, and persistent large placed puffins. No other intentional changes.
